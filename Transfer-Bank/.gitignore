@@ -1,0 +1,71 @@
+# Arquivos e pastas de build
+target/
+build/
+out/
+
+# Maven
+.mvn/
+!**/src/main/**/target/
+!**/src/test/**/target/
+mvnw
+mvnw.cmd
+maven-wrapper.properties
+maven-wrapper.jar
+
+# Gradle (caso use)
+.gradle/
+build/
+gradlew
+gradlew.bat
+
+# Arquivos de log
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de ambiente
+.env
+*.env
+*.env.local
+*.env.*.local
+
+# Arquivos de configuração de IDEs
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.swp
+*.bak
+
+# Arquivos de teste gerados
+*.test.js
+*.spec.js
+
+# Arquivos de ajuda ou documentação local
+HELP.md
+README.local.md
